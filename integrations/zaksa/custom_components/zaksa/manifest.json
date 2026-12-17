@@ -3,7 +3,7 @@
   "name": "ZAKSA Kędzierzyn-Koźle",
   "codeowners": [],
   "config_flow": true,
-  "dependencies": [],
+  "dependencies": ["http", "frontend"],
   "documentation": "https://www.plusliga.pl",
   "integration_type": "service",
   "iot_class": "cloud_polling",

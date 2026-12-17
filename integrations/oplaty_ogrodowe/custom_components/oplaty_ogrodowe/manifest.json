@@ -1,0 +1,11 @@
+{
+  "domain": "oplaty_ogrodowe",
+  "name": "Opłaty Ogrodowe (ROD)",
+  "codeowners": ["@oplaty-ogrodowe"],
+  "config_flow": true,
+  "documentation": "https://oplatyogrodowe.pl",
+  "integration_type": "hub",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://oplatyogrodowe.pl",
+  "version": "1.0.0"
+}

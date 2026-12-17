@@ -1,0 +1,30 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Select Allotment Garden (ROD)",
+        "description": "Select the city and your Allotment Garden (ROD) integrated with the Garden Payments system.",
+        "data": {
+          "garden_id": "Allotment Garden"
+        }
+      },
+      "plot": {
+        "title": "Plot credentials and login",
+        "description": "Enter credentials for garden: {garden}",
+        "data": {
+          "plot_id": "Plot number",
+          "password": "Password or PIN",
+          "email": "Email address (optional)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Failed to connect to oklatyogrodowe.pl server.",
+      "invalid_auth": "Invalid PIN/password or plot number.",
+      "unknown": "An unexpected error occurred."
+    },
+    "abort": {
+      "already_configured": "This plot is already configured."
+    }
+  }
+}

@@ -1,0 +1,23 @@
+name: Pixelix Control
+version: "1.0.0"
+slug: pixelix_control
+description: Local Pixelix LED matrix controller for Home Assistant
+url: https://local.invalid/pixelix-control
+arch:
+  - amd64
+startup: application
+boot: auto
+init: false
+host_network: true
+options:
+  pixelix_ip: 192.168.1.111
+  mqtt_host: 192.168.1.15
+  mqtt_port: 1883
+  mqtt_username: addons
+  mqtt_password: ""
+schema:
+  pixelix_ip: str
+  mqtt_host: str
+  mqtt_port: port
+  mqtt_username: str
+  mqtt_password: password

@@ -1,0 +1,33 @@
+podaj_odczyt:
+  name: Podaj odczyt licznika
+  description: Przesyła aktualny stan licznika prądu lub wody do zarządu ROD w systemie Opłaty Ogrodowe.
+  fields:
+    rodzaj_licznika:
+      name: Rodzaj licznika
+      description: Wybierz rodzaj licznika (woda lub prąd).
+      required: true
+      example: "prad"
+      selector:
+        select:
+          options:
+            - label: Licznik energii elektrycznej (Prąd)
+              value: prad
+            - label: Licznik wody
+              value: woda
+    stan_licznika:
+      name: Stan licznika
+      description: Aktualna wartość licznika (np. 5222.0 dla energii, 29.2 dla wody).
+      required: true
+      example: 5225.0
+      selector:
+        number:
+          min: 0
+          max: 999999
+          step: 0.1
+          mode: box
+    entry_id:
+      name: Identyfikator wpisu (opcjonalnie)
+      description: Wskaż konkretną działkę, jeśli masz skonfigurowanych kilka.
+      required: false
+      selector:
+        text:

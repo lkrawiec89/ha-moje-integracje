@@ -1,0 +1,12 @@
+{
+  "domain": "nju_mobile",
+  "name": "nju mobile (nieoficjalna)",
+  "codeowners": [],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://www.njumobile.pl",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "requirements": [],
+  "version": "0.1.0"
+}

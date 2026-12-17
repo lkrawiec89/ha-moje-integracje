@@ -1,0 +1,76 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "nju mobile",
+        "description": "Dane logowania do konta nju (subskrypcja).",
+        "data": {
+          "email": "E-mail",
+          "password": "Hasło"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Zaloguj ponownie",
+        "data": {
+          "password": "Hasło"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Nieprawidłowy e-mail lub hasło",
+      "cannot_connect": "Brak połączenia z nju"
+    },
+    "abort": {
+      "already_configured": "To konto jest już skonfigurowane",
+      "reauth_successful": "Zalogowano ponownie"
+    }
+  },
+  "entity": {
+    "sensor": {
+      "data_left": {
+        "name": "Pozostałe dane"
+      },
+      "data_used": {
+        "name": "Zużyte dane"
+      },
+      "data_total": {
+        "name": "Pakiet danych"
+      },
+      "data_used_percent": {
+        "name": "Zużycie pakietu"
+      },
+      "renewal": {
+        "name": "Odnowienie pakietu"
+      },
+      "monthly_fee": {
+        "name": "Opłata miesięczna"
+      },
+      "wallet": {
+        "name": "Portfel"
+      },
+      "tenure_months": {
+        "name": "Staż"
+      },
+      "unpaid_count": {
+        "name": "Nieopłacone faktury"
+      },
+      "unpaid_amount": {
+        "name": "Zaległość"
+      },
+      "next_charge_amount": {
+        "name": "Najbliższa opłata"
+      },
+      "next_charge_date": {
+        "name": "Data najbliższej opłaty"
+      },
+      "wallet_shortfall": {
+        "name": "Brakuje w portfelu"
+      }
+    },
+    "binary_sensor": {
+      "payment_problem": {
+        "name": "Problem z płatnością"
+      }
+    }
+  }
+}

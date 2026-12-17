@@ -1,0 +1,33 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Wybór Ogrodu Działkowego (ROD)",
+        "description": "Wybierz miejscowość i swój Rodzinny Ogród Działkowy współpracujący z systemem Opłaty Ogrodowe.",
+        "data": {
+          "garden_id": "Ogród Działkowy"
+        }
+      },
+      "plot": {
+        "title": "Dane działki i logowanie",
+        "description": "Wprowadź dane dostępowe dla ogrodu: {garden}",
+        "data": {
+          "plot_id": "Numer działki",
+          "password": "Hasło lub PIN",
+          "email": "Adres e-mail (opcjonalnie)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Nie udało się połączyć z serwerem oklatyogrodowe.pl. Sprawdź połączenie z internetem.",
+      "invalid_auth": "Niepoprawne hasło lub PIN. Upewnij się, że podajesz hasło (jeśli PIN został zmieniony na hasło).",
+      "invalid_password": "Niepoprawne hasło do działki. Jeśli nie pamiętasz hasła, podaj e-mail zarejestrowany w biurze ROD.",
+      "invalid_pin": "Błędny PIN działki. Sprawdź poprawność numeru działki i PIN-u.",
+      "blocked": "Konto zostało tymczasowo zablokowane na 15 minut z powodu zbyt wielu prób. Odczekaj kwadrans.",
+      "unknown": "Wystąpił nieoczekiwany błąd serwera. Sprawdź dane logowania."
+    },
+    "abort": {
+      "already_configured": "Ta działka została już skonfigurowana w Home Assistant."
+    }
+  }
+}

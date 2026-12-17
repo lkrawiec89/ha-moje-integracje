@@ -1,0 +1,4 @@
+0 6 * * 1,4 /opt/t3code/projects/lll/Class-Treasury-Pro/scripts/supabase-keep-alive.sh >> /tmp/supabase_keep_alive.log 2>&1
+* * * * * /usr/bin/python3 /opt/t3code/projects/OpenMausBot-Archive/scripts/zaksa_tracker_to_ha.py >> /tmp/zaksa_tracker.log 2>&1
+30 4 * * * /usr/bin/python3 /opt/t3code/userdata/scripts/ha_backup_cleanup.py >> /opt/t3code/userdata/scripts/ha_backup_cleanup.log 2>&1
+*/5 * * * * /usr/bin/python3 -I /opt/t3code/projects/OpenMausBot-Archive/limity-ai/router_lte_to_mqtt.py >> /tmp/router_lte_to_mqtt.log 2>&1
